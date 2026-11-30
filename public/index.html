@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Fish Farm — Sign In</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page-body">
+    <div class="auth-clean-card">
+        <div class="auth-top-banner">
+            <img src="images/farm-hero.jpg" alt="Smart Fish Farm" class="auth-full-photo">
+        </div>
+
+        <div class="auth-body-panel">
+            <div class="app-brand-header">
+                <h1 class="app-main-title">Smart Fish Farm</h1>
+                <h2 class="welcome-skyblue">Welcome Back</h2>
+            </div>
+
+            <div class="auth-tabs" role="tablist">
+                <button type="button" id="tab-login" class="auth-tab active">Sign In</button>
+                <button type="button" id="tab-register" class="auth-tab">Create Account</button>
+            </div>
+
+            <div id="auth-alert" class="alert hidden"></div>
+
+            <form id="login-form" class="auth-form" novalidate>
+                <div class="modern-input-group">
+                    <label for="login-username">Username</label>
+                    <div class="input-icon-wrap">
+                        <svg class="field-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                        <input type="text" id="login-username" placeholder="Enter your username" autocomplete="username">
+                    </div>
+                </div>
+
+                <div class="modern-input-group">
+                    <label for="login-password">Password</label>
+                    <div class="input-icon-wrap">
+                        <svg class="field-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                        </svg>
+                        <input type="password" id="login-password" placeholder="Enter your password" autocomplete="current-password">
+                        <button type="button" id="btn-toggle-login-pass" class="toggle-pass-btn">Show</button>
+                    </div>
+                </div>
+
+                <button type="submit" id="btn-signin-submit" class="btn-modern-submit">
+                    <span>Sign In</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </button>
+            </form>
+
+            <form id="register-form" class="auth-form hidden" novalidate>
+                <div class="modern-input-group">
+                    <label for="reg-fullname">Full Name</label>
+                    <div class="input-icon-wrap">
+                        <svg class="field-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="8.5" cy="7" r="4"></circle>
+                            <line x1="20" y1="8" x2="20" y2="14"></line>
+                            <line x1="23" y1="11" x2="17" y2="11"></line>
+                        </svg>
+                        <input type="text" id="reg-fullname" placeholder="Full Name">
+                    </div>
+                </div>
+
+                <div class="modern-input-group">
+                    <label for="reg-username">Username</label>
+                    <div class="input-icon-wrap">
+                        <svg class="field-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-3.92 7.94"></path>
+                        </svg>
+                        <input type="text" id="reg-username" placeholder="Username (min 4 chars)">
+                    </div>
+                </div>
+
+                <div class="modern-input-group">
+                    <label for="reg-role">Role</label>
+                    <div class="input-icon-wrap">
+                        <svg class="field-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                        <select id="reg-role">
+                            <option value="Manager">Manager</option>
+                            <option value="Accountant">Accountant</option>
+                            <option value="Auditor">Auditor</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="modern-input-group">
+                    <label for="reg-password">Password</label>
+                    <div class="input-icon-wrap">
+                        <svg class="field-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                        </svg>
+                        <input type="password" id="reg-password" placeholder="Password (min 6 chars)">
+                        <button type="button" id="btn-toggle-reg-pass" class="toggle-pass-btn">Show</button>
+                    </div>
+                </div>
+
+                <button type="submit" id="btn-register-submit" class="btn-modern-submit btn-register-accent">
+                    <span>Create Account</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                </button>
+            </form>
+        </div>
+    </div>
+    <script src="js/auth.js?v=3"></script>
+</body>
+</html>
